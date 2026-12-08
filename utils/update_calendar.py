@@ -20,8 +20,8 @@ if len(sys.argv) == 3:
     start_str = sys.argv[1]
     end_str = sys.argv[2]
 else:
-    start_str = "2026-01-01"
-    end_str = "2026-12-31"
+    start_str = "2027-01-01"
+    end_str = "2027-12-31"
 
 start = datetime.strptime(start_str, "%Y-%m-%d").replace(tzinfo=tz.UTC)
 end = datetime.strptime(end_str, "%Y-%m-%d").replace(tzinfo=tz.UTC)
