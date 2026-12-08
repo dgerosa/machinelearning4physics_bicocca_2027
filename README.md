@@ -2,7 +2,7 @@
 **[Davide Gerosa](https://davidegerosa.com/)** (module lead) - davide.gerosa@unimib.it  
 **Federico De Santi** (teaching assistant) - f.desanti@campus.unimib.it
 
-University of Milano-Bicocca, 2026. [BSc in Artificial Intelligence](https://www.unimib.it/undergraduate/artificial-intelligence).
+University of Milano-Bicocca, 2027. [BSc in Artificial Intelligence](https://www.unimib.it/undergraduate/artificial-intelligence).
 
 ## Aims
 
@@ -60,9 +60,9 @@ Our schedule is as follows. [Here is a public calendar](https://calendar.google.
 
 **Coding**. Each class will be about 1h of lecture and about 3h of coding. You will need to run python, see [here for instructions](pythonsetup.md).
 
-**News+emails**: [elearning.unipv.it/course/section.php?id=102930](https://elearning.unipv.it/course/section.php?id=102930)
+**News+emails**: [elearning.unipv.it/course/section.php?id=12589](https://elearning.unipv.it/course/section.php?id=12589)
 
-**Recordings**: [elearning.unimib.it/course/view.php?id=60763](https://elearning.unimib.it/course/view.php?id=60763)
+**Recordings**: [elearning.unimib.it/course/view.php?id=67365](https://elearning.unimib.it/course/view.php?id=67365)
 
 
 
@@ -73,6 +73,7 @@ Each lecture has an exercise at the end (actually, most of the time in class is 
 ## Past editions
 
 - Current: [dgerosa.github.io/machinelearning4physics](https://dgerosa.github.io/machinelearning4physics)
+- 2026: [github.com/dgerosa/machinelearning4physics_bicocca_2025](https://github.com/dgerosa/machinelearning4physics_bicocca_2026)
 - 2025: [github.com/dgerosa/machinelearning4physics_bicocca_2025](https://github.com/dgerosa/machinelearning4physics_bicocca_2025)
 - 2024: [github.com/dgerosa/machinelearning4physics_bicocca_2024](https://github.com/dgerosa/machinelearning4physics_bicocca_2024)
 
