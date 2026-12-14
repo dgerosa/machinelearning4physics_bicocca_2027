@@ -1,32 +1,36 @@
 # Exams
 
-You will be marked on both your submitted exercises, as well as an oral exam.  The outcome will be provided as a *passed* / *not passed* statement (no numbers). 
+Here are some guidelines on exams and evaluation. There will be no exceptions. If anything is unclear, please ask!
+
+## Schedule and arrangements
+
+- You will be assessed on both your submitted exercises and an oral exam. The outcome will be reported as *passed* / *not passed* (no numerical grades).
+- The exam calendar is available on the student portal (“appelli”). You must, of course, sign up there.
+- For each exam session, the portal reports the exam date as well as the deadline for signing up, usually five days earlier.
+- **You must submit your code by the sign-up deadline**, not by the official exam date. This is necessary so that we can mark your exercises before the oral exam.
+- **Oral exams are only for students who have submitted their notebooks on time.** There will be no exceptions. If you have signed up for the exam but have not submitted your exercises, you will be marked as a no-show.
+- We will communicate the schedule of the oral exams as soon as we have the list of students who have signed up and submitted their exercises. Kindly note that setting the schedule of the oral exams is up to the examiners, not the students.
+- All oral exams must be taken in person, not online. There will be no exceptions.
 
 ## Submit your code
 
-You do not need to submit assignments after every lecture. Please share them all together at the end of the course, when you are ready. 
+Here are some instructions for submitting your exercises, assuming you are not familiar with Git. If you're a Git pro, just go ahead and use your terminal!
 
-These are some instructions to submit your exercises, assuming you don't know how to use git. But if you're a git pro just go ahead and use your terminal! 
+1. Go to [github.com](https://www.github.com) and create an account if you don't already have one. Please pick a professional username.
+2. Click the + button in the top-right corner, then select *New repository*.
+3. Name your new repository `machinelearning4physics_bicocca_2026_solutions`. Set it to **PRIVATE**. Click on *Create repository*.
+4. Click on *Upload existing files*.
+5. On the next page, upload your exercises and then click the green *Commit changes* button.
+6. Go to *Settings*, then *Collaborators*, and then *Add people*.
+7. Add the users **dgerosa** (Davide Gerosa) and **TDB** (TDB). Be careful to select the right people!
 
-1. Go to [github.com](www.github.com) and create an account there (if you don't have one already). Pick a professional username please.
-2. Hit the + button in the top-right corner, then *New repository*.
-3. Call your new repository `machinelearning4physics_bicocca_2026_solutions`. Set it to **PRIVATE**. Click on *Create repository*.
-4. Click on *Upload existing files*. 
-5. On the next page, upload your exercises and then click the green button *Commit changes*.
-6. Then go to *Settings*, then *Collaborators* and then *Add people*
-7. Here add users **dgerosa** (Davide Gerosa) and **fdesanti** (Federico De Santi). Careful: select the right people!
+When you're done, send us an email to let us know that your code is ready to be marked.
 
-When you're done, send us an email to say your codes are ready to be marked. 
+## Grade registration
 
-## Oral exams
-
-- Assessment follows the official exam dates (“appelli”) listed on the student portal. You must of course sign up there.
-- Oral exams will take place after such exam date, **only for students who have submitted their notebooks by that exam date.** There will be no exceptions.
-- Oral exams will generally take place within one week of the exam date reported on the student portal.
-- All oral exams are to be completed in person, not online. There will be no exceptions.
-- The exact day/time of the oral exams will be determined based on our availability and the number of students registered. In general, we are not able to accommodate individual rescheduling requests by students, so do not count on it.
-- An exam session can be closed on the student portal only after all students registered for that session have completed their oral exams.
-- The University of Pavia’s examination system requires more than a week between the closure of an exam session and the formal registration of the grades on the student career.
-- Given all of the above, you should allow **up to three weeks** between the official exam date and the date on which your grade will finally appear in your academic record.
-- Please keep this timeline in mind if you need your grade to be registered by a specific date in order to graduate. Several exam sessions are offered throughout the year: **it is your responsibility to plan accordingly**. I will not accommodate further requests in this regard.
-- For instance, if you plan to graduate in September, do not take the exam in September, there might not be enough time.
+- After you have taken your oral exams, I will close the exam session and formally register your grades.
+- An exam session can only be closed on the student portal after all students registered for that session have completed their oral exams.
+- The University of Pavia's examination system requires more than a week between the closure of an exam session and the formal registration of grades in students' academic records.
+- Given all of the above, you should conservatively allow **up to three weeks** between the official exam date and the date on which your grade will finally appear in your academic record.
+- Please keep this timeline in mind if you need your grade to be registered by a specific date in order to graduate. Several exam sessions are offered throughout the year: **it is your responsibility to plan accordingly**. I will not accommodate additional requests in this regard.
+- For instance, if you plan to graduate in September, do not take the exam in September. There will not be enough time.
