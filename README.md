@@ -60,7 +60,8 @@ _No events between 2027-01-01 and 2027-12-31._
 
 ## Exams
 
-Each lecture has an exercise at the end (actually, most of the time in class is dedicated to completing these problems!). You will first have to submit your codes showcasing what you've done on these problems, there will then be an oral exam to verify that you have appropriately understood the course material. See [here for detailed guidelines](examsubmission.md). 
+Each lecture has an exercise at the end (actually, most of the time in class is dedicated to completing these problems!). You will first have to submit your codes showcasing what you've done on these problems, there will then be an oral exam to verify that you have appropriately understood the course material. See [here for detailed guidelines](examsubmission.md) (there will not be exceptions; if the guidelines are unclear, please ask!). 
+
 
 ## Past editions
 
