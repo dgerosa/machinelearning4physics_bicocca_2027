@@ -5,7 +5,7 @@ Here are some guidelines on exams and evaluation. There will be no exceptions. I
 ## Schedule and arrangements
 
 - You will be assessed on both your submitted exercises and an oral exam. The outcome will be reported as *passed* / *not passed* (no numerical grades).
-- The exam calendar is available on the student portal (“appelli”). You must, of course, sign up there.
+- The exam calendar is available on the student portal (“appelli”). You must sign up there.
 - For each exam session, the portal reports the exam date as well as the deadline for signing up, usually five days earlier.
 - **You must submit your code by the sign-up deadline**, not by the official exam date. This is necessary so that we can mark your exercises before the oral exam.
 - **Oral exams are only for students who have submitted their notebooks on time.** There will be no exceptions. If you have signed up for the exam but have not submitted your exercises, you will be marked as a no-show.
